@@ -61,6 +61,11 @@
     }
   },
   {
+    "type": "diff",
+    "named": true,
+    "fields": {}
+  },
+  {
     "type": "header",
     "named": true,
     "fields": {}
@@ -108,6 +113,10 @@
       "types": [
         {
           "type": "comment",
+          "named": true
+        },
+        {
+          "type": "diff",
           "named": true
         },
         {
@@ -363,11 +372,11 @@
   },
   {
     "type": "commit",
-    "named": true
+    "named": false
   },
   {
     "type": "commit",
-    "named": false
+    "named": true
   },
   {
     "type": "committed",
