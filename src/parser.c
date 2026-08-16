@@ -17,7 +17,7 @@
 #define STATE_COUNT 249
 #define LARGE_STATE_COUNT 2
 #define SYMBOL_COUNT 123
-#define ALIAS_COUNT 0
+#define ALIAS_COUNT 1
 #define TOKEN_COUNT 89
 #define EXTERNAL_TOKEN_COUNT 0
 #define FIELD_COUNT 4
@@ -147,6 +147,7 @@ enum {
   aux_sym_summary_repeat1 = 120,
   aux_sym_summary_repeat2 = 121,
   aux_sym_path_repeat1 = 122,
+  alias_sym_diff = 123,
 };
 
 static const char * const ts_symbol_names[] = {
@@ -273,6 +274,7 @@ static const char * const ts_symbol_names[] = {
   [aux_sym_summary_repeat1] = "summary_repeat1",
   [aux_sym_summary_repeat2] = "summary_repeat2",
   [aux_sym_path_repeat1] = "path_repeat1",
+  [alias_sym_diff] = "diff",
 };
 
 static const TSSymbol ts_symbol_map[] = {
@@ -399,6 +401,7 @@ static const TSSymbol ts_symbol_map[] = {
   [aux_sym_summary_repeat1] = aux_sym_summary_repeat1,
   [aux_sym_summary_repeat2] = aux_sym_summary_repeat2,
   [aux_sym_path_repeat1] = aux_sym_path_repeat1,
+  [alias_sym_diff] = alias_sym_diff,
 };
 
 static const TSSymbolMetadata ts_symbol_metadata[] = {
@@ -894,6 +897,10 @@ static const TSSymbolMetadata ts_symbol_metadata[] = {
     .visible = false,
     .named = false,
   },
+  [alias_sym_diff] = {
+    .visible = true,
+    .named = true,
+  },
 };
 
 enum {
@@ -928,26 +935,26 @@ static const TSFieldMapEntry ts_field_map_entries[] = {
 static const TSSymbol ts_alias_sequences[PRODUCTION_ID_COUNT][MAX_ALIAS_SEQUENCE_LENGTH] = {
   [0] = {0},
   [1] = {
-    [1] = sym_message,
+    [1] = alias_sym_diff,
   },
   [2] = {
-    [2] = sym_message,
+    [2] = alias_sym_diff,
   },
   [4] = {
-    [3] = sym_message,
+    [3] = alias_sym_diff,
   },
   [5] = {
-    [4] = sym_message,
+    [4] = alias_sym_diff,
   },
   [6] = {
-    [5] = sym_message,
+    [5] = alias_sym_diff,
   },
 };
 
 static const uint16_t ts_non_terminal_alias_map[] = {
   aux_sym__rest, 2,
     aux_sym__rest,
-    sym_message,
+    alias_sym_diff,
   0,
 };
 

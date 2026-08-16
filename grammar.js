@@ -52,7 +52,7 @@ module.exports = grammar({
         repeat($._trailer),
         repeat(seq($._newline, optional($.comment))),
         optional(
-          seq(alias(SCISSORS, $.scissors), optional(alias($._rest, $.message)))
+          seq(alias(SCISSORS, $.scissors), optional(alias($._rest, $.diff)))
         )
       ),
 

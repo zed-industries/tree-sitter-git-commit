@@ -178,7 +178,7 @@ index 00000000..ee9808dc
   (comment)
   (comment)
   (scissors)
-  (message))
+  (diff))
 
 ================================================================================
 Commit with scissors cleanup
@@ -197,7 +197,7 @@ tmp
 (source
   (subject)
   (scissors)
-  (message))
+  (diff))
 
 ================================================================================
 Changes not staged for commit
